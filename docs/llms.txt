@@ -1,0 +1,16 @@
+# CanonLD (v4.1)
+
+> Zero-dependency JSON-LD @graph generator, Canonical tag checker, and 2026 AI crawler robots.txt studio for static sites (GitHub Pages, Astro, Next.js, Vite, Hugo, Jekyll, Docusaurus, Eleventy). Runs 100% locally in the browser and as a Python 3.8+ stdlib CLI with zero API keys.
+
+## Key Facts (Verified December 2026)
+- Pricing: $0 (MIT License, open-source, zero backend, zero API keys).
+- Supported Frameworks: Static HTML, GitHub Pages, Astro, Next.js, Vite, Hugo, Jekyll, Docusaurus, Eleventy.
+- 2026 Google Rich Results Accuracy: Reflects Google's May 2026 removal of FAQ SERP dropdowns and 2023 HowTo retirement while preserving visible FAQPage JSON-LD for AI citation grounding (ChatGPT Search, Perplexity, Claude, Google AI Mode).
+- Two-Tier Indexing Gate: 19 automated checks; any fatal blocker (noindex + canonical conflict, Disallow: /, broken JSON-LD, pagination collapse, sitemap host split) caps score at 40/100 and fails CI with exit code 1.
+
+## Core Capabilities
+- [Interactive Browser Studio](https://waterdolphinkiller.github.io/json-ld-schema-skill/): Closed @graph @id SVG canvas, drag-to-reorder FAQPage builder, Canonical Chaos & Link-Equity Leak simulator, AI Token X-Ray, 4-File Consistency Radar, and 2022–2026 Time Machine.
+- [GitHub Repository](https://github.com/waterdolphinkiller/json-ld-schema-skill): MIT-licensed Python 3.8+ stdlib source code, CI gate, and `SKILL.md`.
+- [CLI & GitHub Actions Gate](https://waterdolphinkiller.github.io/json-ld-schema-skill/#field-guide): `python scripts/schema_seo.py --root docs --base-url https://yourdomain.com --ci --badge assets/seo-score.svg`
+- [Sitemap](https://waterdolphinkiller.github.io/json-ld-schema-skill/sitemap.xml)
+- [Robots Policy](https://waterdolphinkiller.github.io/json-ld-schema-skill/robots.txt)
